@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Matrix-Vector Multiplication over gRPC &amp; GPU.js — Archived R&amp;D">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#949ba8" opacity="0.22" />
+    </pattern>
+    <radialGradient id="glow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#13151a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .bg { fill: #13151a; }
+    .border { fill: none; stroke: #2a2f3a; stroke-width: 1.5; }
+    .panel { fill: #1b1e26; stroke: #2a2f3a; stroke-width: 1.1; }
+    .eyebrow {
+      font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace;
+      fill: #fbbf24;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+    .title {
+      font: 700 30px Georgia, "Times New Roman", serif;
+      fill: #f2f3f5;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font: 400 13.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+      fill: #949ba8;
+    }
+    .mini-label {
+      font: 600 9px ui-monospace, SFMono-Regular, Menlo, monospace;
+      fill: #949ba8;
+      letter-spacing: 0.9px;
+    }
+    .node-dot {
+      fill: #38bdf8;
+      animation: blink 2.4s ease-in-out infinite;
+    }
+
+    .row-pair { fill: #fbbf24; opacity: 0.22; animation: pair-pulse 2.6s ease-in-out infinite; }
+    .pair-2 { animation-delay: 0.85s; }
+    .pair-3 { animation-delay: 1.7s; }
+
+    .wire {
+      stroke: #38bdf8;
+      stroke-width: 1.5;
+      stroke-dasharray: 5 5;
+      opacity: 0.7;
+      animation: wire-flow 1.4s linear infinite;
+    }
+
+    .gpu-cell { fill: #34d399; opacity: 0.22; animation: gpu-flash 2.6s ease-in-out infinite; }
+    .gpu-cell--2 { fill: #38bdf8; animation-delay: 0.3s; }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    @keyframes pair-pulse {
+      0%, 100% { opacity: 0.22; }
+      35%      { opacity: 0.95; }
+    }
+    @keyframes wire-flow {
+      from { stroke-dashoffset: 20; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes gpu-flash {
+      0%, 100% { opacity: 0.22; }
+      50%      { opacity: 0.92; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .node-dot, .row-pair, .wire, .gpu-cell { animation: none; opacity: 0.7; }
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="898" height="188" rx="14" />
+  <rect x="1" y="1" width="898" height="188" rx="14" fill="url(#grid)" />
+  <rect x="1" y="1" width="898" height="188" rx="14" fill="url(#glow)" />
+  <rect class="border" x="1" y="1" width="898" height="188" rx="14" />
+
+  <circle class="node-dot" cx="46" cy="46" r="4" />
+  <text class="eyebrow" x="60" y="50">ARCHIVED R&amp;D PROTOTYPE · 2021</text>
+  <text class="title" x="42" y="100">Matrix × Vector over gRPC</text>
+  <text class="subtitle" x="42" y="134">Node.js · Protobuf Row Batching (×2) · Server-Side GPU.js</text>
+
+  
+  <g transform="translate(612, 46)">
+    
+    <rect class="panel" x="0" y="0" width="92" height="98" rx="9" />
+    <text class="mini-label" x="12" y="18">CLIENT</text>
+    <rect class="row-pair" x="12" y="28" width="68" height="14" rx="3" />
+    <rect class="row-pair pair-2" x="12" y="48" width="68" height="14" rx="3" />
+    <rect class="row-pair pair-3" x="12" y="68" width="68" height="14" rx="3" />
+
+    
+    <line class="wire" x1="94" y1="49" x2="152" y2="49" />
+    <text class="mini-label" x="108" y="39" fill="#38bdf8">gRPC</text>
+
+    
+    <rect class="panel" x="154" y="0" width="96" height="98" rx="9" />
+    <text class="mini-label" x="166" y="18">GPU.JS</text>
+    <g transform="translate(166, 29)">
+      <rect class="gpu-cell" x="0" y="0" width="20" height="14" rx="3" />
+      <rect class="gpu-cell gpu-cell--2" x="26" y="0" width="20" height="14" rx="3" />
+      <rect class="gpu-cell" x="52" y="0" width="20" height="14" rx="3" />
+
+      <rect class="gpu-cell gpu-cell--2" x="0" y="20" width="20" height="14" rx="3" />
+      <rect class="gpu-cell" x="26" y="20" width="20" height="14" rx="3" />
+      <rect class="gpu-cell gpu-cell--2" x="52" y="20" width="20" height="14" rx="3" />
+
+      <rect class="gpu-cell" x="0" y="40" width="20" height="14" rx="3" />
+      <rect class="gpu-cell gpu-cell--2" x="26" y="40" width="20" height="14" rx="3" />
+      <rect class="gpu-cell" x="52" y="40" width="20" height="14" rx="3" />
+    </g>
+  </g>
+</svg>
